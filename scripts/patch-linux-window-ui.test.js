@@ -1103,8 +1103,9 @@ test("default core patch descriptors are grouped and unique", () => {
     computerUseInstallFlow.pattern.test(
       "app-initial~avatarOverlayCompositionSurface~artifact-tab-content.electron~notebook-preview-~iaq4jiqv-current.js",
     ),
-    true,
+    false,
   );
+  assert.equal(computerUseInstallFlow.pattern.test("app-initial-current.js"), true);
   assert.equal(computerUseInstallFlow.pattern.test("app-initial~app-main-current.js"), false);
   const computerUseHostPlatform = descriptors.find(
     (descriptor) => descriptor.id === "linux-computer-use-host-platform",
@@ -1113,8 +1114,9 @@ test("default core patch descriptors are grouped and unique", () => {
     computerUseHostPlatform.pattern.test(
       "app-initial~artifact-tab-content.electron~notebook-preview-panel~app-main~settings-command-~ekwfx4j1-current.js",
     ),
-    true,
+    false,
   );
+  assert.equal(computerUseHostPlatform.pattern.test("app-initial-current.js"), true);
   assert.equal(computerUseHostPlatform.pattern.test("app-initial~app-main-current.js"), false);
   assert.equal(
     descriptors.find((descriptor) => descriptor.id === "linux-terminal-user-path")?.ciPolicy,

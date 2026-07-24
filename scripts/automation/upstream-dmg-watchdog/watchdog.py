@@ -21,7 +21,7 @@ import time
 import uuid
 
 
-DEFAULT_URL = "https://persistent.oaistatic.com/codex-app-prod/ChatGPT.dmg"
+DEFAULT_URL = "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.721.31836.zip"
 DEFAULT_TTL_SECONDS = 7200
 DEFAULT_REPOSITORY = "ilysenko/codex-desktop-linux"
 NIX_REFRESH_BRANCH = "codex/nix-upstream-refresh"

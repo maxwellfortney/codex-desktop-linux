@@ -5,7 +5,7 @@
 # shellcheck shell=bash
 
 # ---- Download or find Codex DMG ----
-DEFAULT_DMG_URL="https://persistent.oaistatic.com/codex-app-prod/ChatGPT.dmg"
+DEFAULT_DMG_URL="https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.721.31836.zip"
 DMG_URL="${CODEX_UPSTREAM_DMG_URL:-$DEFAULT_DMG_URL}"
 DMG_REMOTE_FINGERPRINT=""
 

@@ -149,7 +149,7 @@ impl RuntimeConfig {
         };
 
         let config = Self {
-            dmg_url: "https://persistent.oaistatic.com/codex-app-prod/ChatGPT.dmg".to_string(),
+            dmg_url: "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.721.31836.zip".to_string(),
             initial_check_delay_seconds: 30,
             check_interval_hours: DEFAULT_CHECK_INTERVAL_HOURS,
             auto_install_on_app_exit: true,

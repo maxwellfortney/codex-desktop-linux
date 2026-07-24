@@ -92,12 +92,11 @@
           cp ${./scripts/lib/native-modules.sh} "$out/scripts/lib/native-modules.sh"
         '';
 
+        codexVersion = "26.721.31836";
         codexDmg = pkgs.fetchurl {
-          url = "https://persistent.oaistatic.com/codex-app-prod/ChatGPT.dmg";
-          hash = "sha256-6NVeJciYIkQB9mlADP1Q3X5fIbbMUB3YfxOW7K4zOOg=";
+          url = "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-${codexVersion}.zip";
+          hash = "sha256-h0t2YerYnrVD7MkznuKa8FyvmH3P66zt1XUjtnt3FPw=";
         };
-
-        codexVersion = "26.721.30844";
         electronVersion = "42.3.0";
         electronPlatform =
           {
